@@ -47,3 +47,16 @@ The project is related to UN Sustainable Development Goal 11: Sustainable Cities
 ## Project Status
 
 The project is currently in the planning and requirements definition stage.
+
+## Reference Article
+
+Işık, F., Kanyılmaz, R., Çağlak, S., Eraslan, S.,
+& Zeybek, H. İ. (2026).
+
+Spatially explicit modeling of road icing susceptibility
+using GIS and a multi-criteria decision approach:
+A case study of Gümüşhane city (Türkiye).
+
+- [Research Article](https://doi.org/10.26833/ijeg.1777524)
+- [Full Text PDF](https://dergipark.org.tr/en/download/article-file/5211288)
+- [Literature Review](Week1/03_Literature_Review.md)
