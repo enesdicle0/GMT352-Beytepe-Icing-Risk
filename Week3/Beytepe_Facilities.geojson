@@ -1,0 +1,3230 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.733044,
+          39.8709059
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6321657006",
+        "name": "Fakülteler",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7332392,
+          39.8712491
+        ]
+      },
+      "properties": {
+        "osm_id": "node/6321657007",
+        "name": "Tömer Durağı",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7334715,
+          39.8617139
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9431296533",
+        "name": "Hukuk Fakültesi",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7332804,
+          39.8615276
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11011408241",
+        "name": "Hukuk Fakültesi",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7331426,
+          39.8680198
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11011408253",
+        "name": "Öğrenci Evleri",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7334691,
+          39.8640581
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11011408254",
+        "name": "Mühendislik Fakültesi",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7332641,
+          39.8639094
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11011408255",
+        "name": "Mühendislik Fakültesi",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.733371,
+          39.8673115
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11011408256",
+        "name": "Öğrenci Evleri",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364428,
+          39.862624
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11169497178",
+        "name": "Starbucks",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7357513,
+          39.8625124
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11169497179",
+        "name": "Coffee Break",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7321789,
+          39.868801
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11259833597",
+        "name": "Geyik Cafe Bistro",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7356665,
+          39.8627833
+        ]
+      },
+      "properties": {
+        "osm_id": "node/11522502495",
+        "name": "Unnamed",
+        "category": "bus_stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.733803,
+          39.8706467
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12017127060",
+        "name": "Container Coffee Hacettepe Üniversitesi",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7317241,
+          39.8684001
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12445939345",
+        "name": "Coffee Lab",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.732298,
+          39.8685353
+        ]
+      },
+      "properties": {
+        "osm_id": "node/12445939346",
+        "name": "Coffy BAM",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7317912,
+          39.863897
+        ]
+      },
+      "properties": {
+        "osm_id": "node/13902341606",
+        "name": "Hukuk Fakültesi Kütüphanesi",
+        "category": "library"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7401001,
+          39.8666396
+        ]
+      },
+      "properties": {
+        "osm_id": "node/14213143973",
+        "name": "Yeşil Vadi Restoran",
+        "category": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7348348,
+          39.87087
+        ]
+      },
+      "properties": {
+        "osm_id": "way/343982637",
+        "name": "Hacettepe Üniversitesi Beytepe Kampüsü Kütüphanesi",
+        "category": "library"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7377647,
+          39.8665071
+        ]
+      },
+      "properties": {
+        "osm_id": "way/387637766",
+        "name": "Hacettepe Üniversitesi Gıda Mühendisliği Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7402297,
+          39.8634379
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817414",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7344206,
+          39.8641047
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817415",
+        "name": "İnşaat Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7340964,
+          39.8636108
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817419",
+        "name": "Hacettepe Üniversitesi Makine Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7352849,
+          39.8649927
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817423",
+        "name": "Yabancı Diller Yüksekokulu",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7321492,
+          39.8635203
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817424",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.739191,
+          39.8622107
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817425",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7381756,
+          39.8656012
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817432",
+        "name": "HÜNİTEK",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7353524,
+          39.8621538
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817438",
+        "name": "BTK Piyasa Gözetim Laboratuvarı Müdürlüğü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7344157,
+          39.8629593
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817440",
+        "name": "Otomotiv Laboratuvarı",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.737183,
+          39.8619078
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817452",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7403915,
+          39.8627312
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817457",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7344044,
+          39.8632058
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817491",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7389448,
+          39.862633
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817492",
+        "name": "Hacettepe Teknokent 5. Arge",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7338708,
+          39.8656188
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817500",
+        "name": "Harita Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7321564,
+          39.8640252
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817504",
+        "name": "Hacettepe Üniversitesi Hukuk Fakültesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7343505,
+          39.8647692
+        ]
+      },
+      "properties": {
+        "osm_id": "way/422817505",
+        "name": "Piramit Kafe",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7299687,
+          39.8696217
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211437",
+        "name": "Öğrenci Evleri D Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7304845,
+          39.8663215
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211438",
+        "name": "Öğrenci Evleri F Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7302761,
+          39.868822
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211439",
+        "name": "Öğrenci Evleri B Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7301545,
+          39.8692215
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211440",
+        "name": "Öğrenci Evleri C Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7298626,
+          39.8705554
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211441",
+        "name": "Nüfus Etütleri Enstitüsü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7298366,
+          39.8700279
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211444",
+        "name": "Öğrenci Evleri E Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.730188,
+          39.8684296
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211447",
+        "name": "Öğrenci Evleri A Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7308593,
+          39.8722961
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211449",
+        "name": "Spor Bilimleri Fakültesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7310119,
+          39.8715289
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211451",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7383847,
+          39.8615414
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211452",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7313949,
+          39.8715748
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211455",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7369433,
+          39.8660131
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211457",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7304848,
+          39.8706926
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211458",
+        "name": "Yurt Kazan Dairesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7303717,
+          39.871226
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211460",
+        "name": "Parlar Kız Öğrenci Evi",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.739362,
+          39.8616942
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211463",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7356307,
+          39.8699511
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423211465",
+        "name": "Yıldız Amfi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.737324,
+          39.8703129
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385854",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355513,
+          39.8722402
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385855",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371447,
+          39.869073
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385856",
+        "name": "Kimya Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355416,
+          39.8725017
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385857",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7366655,
+          39.8691048
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385858",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7351747,
+          39.8715641
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385859",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7362751,
+          39.8689475
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385860",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7369341,
+          39.8695427
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385861",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.735567,
+          39.8717212
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385862",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736926,
+          39.8702965
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385864",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371286,
+          39.8698435
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385866",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7367315,
+          39.8699958
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385869",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7360789,
+          39.8692485
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385871",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7353709,
+          39.8712632
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385873",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7357614,
+          39.8714205
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385874",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364711,
+          39.8694055
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385875",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364736,
+          39.869041
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385877",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7352882,
+          39.8714111
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385879",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7361924,
+          39.8690955
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385880",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7367848,
+          39.8694064
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385883",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355694,
+          39.8713567
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385885",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7356501,
+          39.8712725
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385887",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7356457,
+          39.8715726
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385888",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736272,
+          39.8693072
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385890",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7365499,
+          39.869257
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385892",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7368368,
+          39.8698584
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385895",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7353679,
+          39.8716332
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385900",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7354758,
+          39.8714875
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385902",
+        "name": "Biyoloji Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7357921,
+          39.8716349
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385905",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736191,
+          39.8694291
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385907",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7366964,
+          39.8693193
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385910",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7367007,
+          39.8702102
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385912",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7369034,
+          39.8697571
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385915",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.735146,
+          39.8713498
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385921",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7363799,
+          39.8691719
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423385923",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7337822,
+          39.8709002
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391371",
+        "name": "Merkez Öğrenci Yemekhanesi",
+        "category": "fast_food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7335641,
+          39.8707537
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391374",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7339988,
+          39.8707311
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391377",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7339836,
+          39.8710674
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391380",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7335656,
+          39.8710676
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391383",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7417413,
+          39.868974
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391386",
+        "name": "Eski KOSGEP Binası",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7416024,
+          39.8682404
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391389",
+        "name": "Endüstri Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7336997,
+          39.8713045
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391392",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7301779,
+          39.8658033
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391394",
+        "name": "Doğramacı Binası",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7298839,
+          39.8660561
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391397",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7335953,
+          39.8708577
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391399",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7343645,
+          39.8708146
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391401",
+        "name": "Hacettepe kahvebahane",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7336958,
+          39.8710439
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391403",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7335645,
+          39.8712821
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391405",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342632,
+          39.8710681
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391407",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7375079,
+          39.8647747
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391410",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7415836,
+          39.8684612
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391413",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7307527,
+          39.8677437
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391415",
+        "name": "Öğrenci Evleri J Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.741746,
+          39.8687558
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423391418",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7362876,
+          39.8643349
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400034",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7368466,
+          39.87089
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400035",
+        "name": "Jeoloji Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371756,
+          39.8724038
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400036",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7369693,
+          39.8728572
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400037",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7341381,
+          39.8694675
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400038",
+        "name": "Fizik Mühendisliği Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7362603,
+          39.8710403
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400039",
+        "name": "Bilgi İşlem Daire Başkanlığı",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7352568,
+          39.8689885
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400040",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7359024,
+          39.8652894
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400042",
+        "name": "İktisadi ve İdari Bilimler Fakültesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7346004,
+          39.867664
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400046",
+        "name": "Rektörlük",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371494,
+          39.8708146
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400049",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7376721,
+          39.8720307
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400050",
+        "name": "B6",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7361683,
+          39.8708085
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400051",
+        "name": "Hacettepe Üniversitesi Yer Bilimleri Binası",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7370595,
+          39.87339
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400052",
+        "name": "B12",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7378698,
+          39.8723346
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400053",
+        "name": "B7",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7360848,
+          39.8657205
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400054",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7376616,
+          39.8727908
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400055",
+        "name": "B3",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7340475,
+          39.8692392
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400056",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7372767,
+          39.8721762
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400057",
+        "name": "B5",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7359669,
+          39.8711191
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400058",
+        "name": "Fen Bilimleri Enstitüsü, Bilgi İşlem Daire Başkanlığı",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364976,
+          39.8656107
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400059",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736872,
+          39.8730868
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400060",
+        "name": "B11",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7374554,
+          39.8732383
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400061",
+        "name": "B13",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7365606,
+          39.8709656
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400062",
+        "name": "Jeoloji Mühendisliği Y3",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7374748,
+          39.8724785
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400063",
+        "name": "B2",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.73649,
+          39.8724765
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400064",
+        "name": "B9",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7366775,
+          39.8727796
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400066",
+        "name": "B10",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736363,
+          39.8652889
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400067",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7346315,
+          39.8698481
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400068",
+        "name": "Elektrik ve Elektronik Mühendisliği Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342383,
+          39.8689357
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400069",
+        "name": "Nükleer Enerji Mühendisliği Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7344363,
+          39.8693849
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400070",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7370734,
+          39.8726279
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400071",
+        "name": "B1",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7372659,
+          39.8729348
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400072",
+        "name": "B4",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342393,
+          39.8696975
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400073",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7363645,
+          39.8705076
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400074",
+        "name": "Jeoloji Mühendisliği Y1",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7368839,
+          39.8723244
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400075",
+        "name": "B8",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736952,
+          39.8711196
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400076",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7348322,
+          39.8695467
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400077",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7346357,
+          39.8690871
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400078",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736755,
+          39.8706649
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400079",
+        "name": "Jeoloji Mühendisliği Y4",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7363564,
+          39.8712726
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400080",
+        "name": "Bilgisayar Mühendisliği ve Yapay Zeka Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7402254,
+          39.8625433
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400081",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7362923,
+          39.8659078
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400082",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7357977,
+          39.8688571
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400083",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7373314,
+          39.8706555
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400084",
+        "name": "İnce Kesit Laboratuvarı",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7358768,
+          39.8660293
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400085",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7374557,
+          39.8730239
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400086",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7347173,
+          39.8694045
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400087",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7361771,
+          39.8729702
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400088",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7404059,
+          39.86255
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400089",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7365984,
+          39.8726383
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400090",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7350459,
+          39.8691119
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400091",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7376619,
+          39.8725839
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400092",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.740611,
+          39.8624061
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400093",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355182,
+          39.8691151
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400094",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7368568,
+          39.872709
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400095",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7352833,
+          39.8691142
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400096",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7348245,
+          39.8693017
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400097",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7369532,
+          39.8724989
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400099",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7350641,
+          39.8693871
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400102",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7368363,
+          39.8733012
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400103",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7345213,
+          39.8689227
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400104",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.736318,
+          39.8657744
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400105",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7348559,
+          39.8697619
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400106",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7373928,
+          39.8720052
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400107",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7379059,
+          39.8721198
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400108",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7361396,
+          39.8705942
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400109",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.735878,
+          39.8655721
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400111",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7367687,
+          39.8726155
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400112",
+        "name": "Amfi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364543,
+          39.8726907
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400114",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7343502,
+          39.8698762
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400117",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7366045,
+          39.8723045
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400119",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7377542,
+          39.8725058
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400120",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7363273,
+          39.8642177
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400121",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7363294,
+          39.8714869
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400122",
+        "name": "Bilgisayar Mühendisliği ve Yapay Zeka Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7375457,
+          39.8729702
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400124",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7346677,
+          39.8693028
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400126",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7340154,
+          39.8690268
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400127",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7365716,
+          39.8654336
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400129",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7366437,
+          39.8704917
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400132",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7373393,
+          39.8734177
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400134",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7365531,
+          39.8715745
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423400135",
+        "name": "Bilgisayar Mühendisliği ve Yapay Zeka Mühendisliği",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7318384,
+          39.870057
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410547",
+        "name": "Beytepe Erkek Öğrenci Yurdu",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.73145,
+          39.8697112
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410548",
+        "name": "Beytepe Kız Öğrenci Yurdu",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.731431,
+          39.8693736
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410549",
+        "name": "Kız Öğrenci Yurdu B Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7322947,
+          39.8700881
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410550",
+        "name": "Erkek Öğrenci Yurdu E Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.731011,
+          39.8697093
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410551",
+        "name": "Erkek Öğrenci Yurdu A Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7318546,
+          39.8704091
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410552",
+        "name": "Erkek Öğrenci Yurdu D Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314245,
+          39.8700902
+        ]
+      },
+      "properties": {
+        "osm_id": "way/423410559",
+        "name": "Erkek Öğrenci Yurdu C Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7320351,
+          39.8672235
+        ]
+      },
+      "properties": {
+        "osm_id": "way/463839144",
+        "name": "Öğrenci Evleri L Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7309458,
+          39.8672283
+        ]
+      },
+      "properties": {
+        "osm_id": "way/463839145",
+        "name": "Öğrenci Evleri N Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7313101,
+          39.8670517
+        ]
+      },
+      "properties": {
+        "osm_id": "way/463839146",
+        "name": "Unnamed",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314052,
+          39.8667833
+        ]
+      },
+      "properties": {
+        "osm_id": "way/463839147",
+        "name": "Öğrenci Evleri K Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7321728,
+          39.8678174
+        ]
+      },
+      "properties": {
+        "osm_id": "way/463839148",
+        "name": "Atatepe Öğrenci Yaşam Merkezi",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7347633,
+          39.8706022
+        ]
+      },
+      "properties": {
+        "osm_id": "way/543801669",
+        "name": "Florida Coffee",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7336468,
+          39.8678429
+        ]
+      },
+      "properties": {
+        "osm_id": "way/544163794",
+        "name": "Beytepe Semt Polikliniği",
+        "category": "clinic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371698,
+          39.8715599
+        ]
+      },
+      "properties": {
+        "osm_id": "way/689151241",
+        "name": "Sinyor Cheff",
+        "category": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355869,
+          39.8661202
+        ]
+      },
+      "properties": {
+        "osm_id": "way/783145125",
+        "name": "Hacettepe Üniversitesi Güzel Sanatlar Fakültesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364251,
+          39.866692
+        ]
+      },
+      "properties": {
+        "osm_id": "way/783145126",
+        "name": "Hacettepe Üniversitesi Heykel Bölümü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7364369,
+          39.8664577
+        ]
+      },
+      "properties": {
+        "osm_id": "way/783145127",
+        "name": "Hacettepe Üniversitesi Güzel Sanatlar Enstitüsü",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7348515,
+          39.8675849
+        ]
+      },
+      "properties": {
+        "osm_id": "way/783145837",
+        "name": "Öğrenci İşleri Dairesi",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7351268,
+          39.8667148
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1060152585",
+        "name": "Container Coffee",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314267,
+          39.8674816
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1208817419",
+        "name": "Bisiklet klübü",
+        "category": "college"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7307964,
+          39.8660359
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1212996336",
+        "name": "Öğrenci Evleri G Blok",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7300761,
+          39.8664783
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1212996339",
+        "name": "Asistan Evleri 2",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7300281,
+          39.8668847
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1212996340",
+        "name": "Asistan Evleri 1",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7290049,
+          39.870093
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1213002779",
+        "name": "Alev Alatlı Kız Öğrenci Yurdu",
+        "category": "dormitory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7367699,
+          39.8725151
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1215330834",
+        "name": "Tiyatro ve Konferans Salonu",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7399295,
+          39.8695678
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1525246462",
+        "name": "Coffe Break",
+        "category": "cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7372773,
+          39.8679463
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/6286366",
+        "name": "Mehmet Akif Ersoy ve K Salonları",
+        "category": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7304985,
+          39.8642986
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/19729729",
+        "name": "Eğitim Fakültesi",
+        "category": "university"
+      }
+    }
+  ]
+}
