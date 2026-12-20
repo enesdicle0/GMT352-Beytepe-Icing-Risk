@@ -71,3 +71,38 @@ A case study of Gümüşhane city (Türkiye).
 During Week 2, the system requirements and database design were completed. Six main entities and four design diagrams were prepared.
 
 **Week 2 Status:** Completed.
+## Week 3 - Database Implementation and Results
+
+- [Week 3 Documentation](Week3/README.md)
+- [Database Creation](Week3/01_Create_Tables.sql)
+- [Real Path Data Integration](Week3/02_Import_Real_Paths.sql)
+- [Terrain Data](Week3/03_Import_Terrain.sql)
+- [Weather Data](Week3/04_Import_Weather.sql)
+- [Synthetic Data Generation](Week3/05_Generate_Synthetic_Data.sql)
+- [Path Importance Analysis](Week3/06_Path_Importance.sql)
+- [Icing Susceptibility Assessment](Week3/07_Icing_Risk_Assessment.sql)
+- [SQL Queries](Week3/08_Analysis_Queries.sql)
+- [Spatial Results - GeoPackage](Week3/Beytepe_Risk_Results.gpkg)
+
+### Main Results
+
+| Parameter | Result |
+|---|---:|
+| Real pedestrian paths | 308 |
+| Total pedestrian path length | 20.157 km |
+| Campus facilities | 215 |
+| Hourly weather records | 744 |
+| Synthetic database records | 1,200 |
+| Model assessments | 10,472 |
+| High maintenance priority paths | 168 |
+| Medium maintenance priority paths | 140 |
+
+### Final Maps
+
+- [Pedestrian Icing Susceptibility Map](Week3/Icing_Susceptibility.pdf)
+- [Winter Maintenance Priority Map](Week3/Winter_Maintenance_Priority.pdf)
+
+The results represent modeled susceptibility and maintenance priorities rather than confirmed icing events.
+
+**Week 3 Status:** Completed.
+
