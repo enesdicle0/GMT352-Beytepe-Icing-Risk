@@ -60,3 +60,14 @@ A case study of Gümüşhane city (Türkiye).
 - [Research Article](https://doi.org/10.26833/ijeg.1777524)
 - [Full Text PDF](https://dergipark.org.tr/en/download/article-file/5211288)
 - [Literature Review](Week1/03_Literature_Review.md)
+- ## Week 2 - System Design
+
+- [System Requirements - Part II](Week2/01_Requirements_Part2.md)
+- [Entity-Relationship Diagram](Week2/02_Entity_Relationship_Diagram.md)
+- [Use-case Diagram](Week2/03_Use_Case_Diagram.md)
+- [Class Diagram](Week2/04_Class_Diagram.md)
+- [Sequence Diagram](Week2/05_Sequence_Diagram.md)
+
+During Week 2, the system requirements and database design were completed. Six main entities and four design diagrams were prepared.
+
+**Week 2 Status:** Completed.
